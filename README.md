@@ -153,10 +153,12 @@ Baking it into Omarchy's core fingerprint wizard as an automatic dependency
 doesn't fit a curated, minimal-surface distro — it's a reasonable manual
 workaround, not something that should silently happen on everyone's machine.
 
-This is documented here (and cross-posted to the
-[Omarchy Discussions](https://github.com/basecamp/omarchy/discussions))
-for anyone who searches their exact hardware ID after hitting the same
-`NoSuchDevice` error.
+This is documented here for anyone who searches their exact hardware ID
+after hitting the same `NoSuchDevice` error. See also the related threads
+on the Omarchy repo:
+
+- [Discussion #3980 — Fingerprint Support](https://github.com/basecamp/omarchy/discussions/3980)
+- [Issue #2046 — Cannot Enroll Fingerprint – NoSuchDevice Error](https://github.com/basecamp/omarchy/issues/2046)
 
 ## Hardware this applies to
 
@@ -171,3 +173,5 @@ for anyone who searches their exact hardware ID after hitting the same
 - [python-validity](https://github.com/uunicorn/python-validity)
 - [python-validity AUR package](https://aur.archlinux.org/packages/python-validity)
 - [uunicorn/python-validity#231 — T480 (06cb:009a) issues](https://github.com/uunicorn/python-validity/issues/231)
+- [basecamp/omarchy Discussion #3980 — Fingerprint Support](https://github.com/basecamp/omarchy/discussions/3980)
+- [basecamp/omarchy Issue #2046 — Cannot Enroll Fingerprint – NoSuchDevice Error](https://github.com/basecamp/omarchy/issues/2046)
